@@ -2,7 +2,7 @@
   "Author": "Taurenkey (Puni.sh)",
   "Name": "Artisan",
   "InternalName": "Artisan",
-  "AssemblyVersion": "4.0.5.27",
+  "AssemblyVersion": "5.0.0.1",
   "Description": "The all-in-one crafting plugin.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/PunishXIV/Artisan",
@@ -16,6 +16,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://s3.puni.sh/media/plugin/6/icon-3h8wd5b9qr.png",
   "Punchline": "A 'simple' crafting plugin.",
-  "Changelog": "- Fix native button scaling issue.",
+  "Changelog": "- Check out the \"What's new\" button in the main window for details.",
   "AcceptsFeedback": true
 }
